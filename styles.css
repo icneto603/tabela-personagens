@@ -1,0 +1,99 @@
+/* ===== Paleta de Cores =====
+   Escolher cores e colorir, em todos os itens possíveis.
+============================== */
+
+body {
+    background-color: #f2f2f2;
+    font-family: Tahoma, sans-serif;
+    color: #000;
+    margin: 0;
+    padding: 0;
+}
+
+/* Centralizar conteúdo */
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+/* Cabeçalho e rodapé */
+header, footer {
+    text-align: center;
+    background-color: #000;
+    color: #f2f2f2;
+    padding: 20px;
+}
+
+/* Título principal */
+h1 {
+    margin: 0;
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+
+/* Tabela */
+table {
+    border-collapse: collapse;
+    width: 80%;
+    max-width: 900px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+caption {
+    caption-side: top;
+    padding: 10px;
+    font-weight: bold;
+    background-color: #333333;
+    color: #f2f2f2;
+    font-size: 1.2rem;
+}
+
+th, td {
+    border: 1px solid #333333;
+    padding: 12px;
+    text-align: center;
+}
+
+/* Cabeçalhos */
+th {
+    background-color: #000000;
+    color: #f2f2f2;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Linhas alternadas */
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Hover da linha */
+tbody tr:hover {
+    background-color: #d9d9d9;
+    transition: 0.3s;
+}
+
+/* Imagens */
+img {
+    border: 3px solid #333333;
+    border-radius: 8px;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+/* Efeito hover na imagem */
+img:hover {
+    transform: scale(1.05);
+    border-color: #000;
+}
+
+/* Rodapé */
+footer p {
+    margin: 0;
+    font-size: 0.9rem;
+}
